@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>💱 Conversor deDivisas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>💱 Conversor de Divisas en Tiempo Real</h1>
+
+    <div class="contenedor">
+        <input type="number" id="cantidad" placeholder="cantidad">
+
+        <select id="monedaOrigen">
+            <option value="USD">Dolar (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+            <option value="ARS">Peso Argentino (ARS)</option>
+        </select>
+
+        <select id="monedaDestino">
+            <option value="ARS">Peso Argentino (ARS)</option>
+            <option value="USD">Dolar (USD)</option>
+            <option value="EUR">Euro (EUR)</option>
+        </select>
+
+        <button onclick="convertir()">Convertir</button>
+
+        <p id="resultado">Resultado: --</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
