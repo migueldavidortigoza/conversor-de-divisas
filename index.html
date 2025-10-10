@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>💱 Conversor deDivisas</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
@@ -9,24 +10,39 @@
     <h1>💱 Conversor de Divisas en Tiempo Real</h1>
 
     <div class="contenedor">
+        <!-- campo para ingresar la cantidad a convertir -->
         <input type="number" id="cantidad" placeholder="cantidad">
-
+        
+        <!-- selección de moneda de origen -->
         <select id="monedaOrigen">
             <option value="USD">Dolar (USD)</option>
             <option value="EUR">Euro (EUR)</option>
             <option value="ARS">Peso Argentino (ARS)</option>
+            <option value="BRL">Real Brasileño (BRL)</option>
+            <option value="GBP">Libra Esterlina (GBP)</option>
+            <option value="JPY">Yen Japonés (JPY)</option>
         </select>
-
+        
+        <!-- selecciona la moneda de destino -->
         <select id="monedaDestino">
             <option value="ARS">Peso Argentino (ARS)</option>
             <option value="USD">Dolar (USD)</option>
             <option value="EUR">Euro (EUR)</option>
+            <option value="BRL">Real Brasileño (BRL)</option>
+            <option value="GBP">Libra Esterlina (GBP)</option>
+            <option value="JPY">Yen Japonés (JPY)</option>
         </select>
 
+        <!-- Botón para ejecutar la converción -->
         <button onclick="convertir()">Convertir</button>
-
+        
+        <!-- Muestra el resultado de la converción -->
         <p id="resultado">Resultado: --</p>
     </div>
+
+    <footer>
+        <p>Desarrolado por <strong>Miguel David Ortigoza</strong> 💻 | Aprendiendo con chatGPT 🚀</p>
+    </footer>
 
     <script src="app.js"></script>
 </body>
